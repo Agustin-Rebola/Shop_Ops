@@ -1,0 +1,4 @@
+/* Slightly larger touch targets */
+button, input, select {
+  min-height: 42px;
+}
